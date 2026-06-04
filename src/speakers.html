@@ -1,0 +1,23 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <title>Raiz Artesana | Ponentes</title>
+  </head>
+  <body class="min-h-screen bg-craft-bg font-sans text-craft-text antialiased">
+    <include src="./views/header.html"></include>
+    <main id="main-content" class="bg-[linear-gradient(180deg,rgb(255_255_255_/_40%),transparent_30%),linear-gradient(180deg,#efe3d3_0%,#f4eadc_100%)]">
+      <section class="py-8 sm:py-12">
+        <div class="section-container">
+          <include src="./views/speakers-intro.html"></include>
+          <include src="./views/speakers-grid.html"></include>
+        </div>
+      </section>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

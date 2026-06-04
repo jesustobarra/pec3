@@ -1,0 +1,153 @@
+<!doctype html>
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <title>Raiz Artesana | Laboratorio IA</title>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-craft-text antialiased">
+    <include src="./views/header.html"></include>
+
+    <main id="main-content">
+      <section class="px-4 pb-14 pt-16 text-center sm:pb-20 sm:pt-24">
+        <p class="mb-4 text-sm font-semibold uppercase tracking-wide text-craft-muted">
+          Raiz Artesana 2026 edition
+        </p>
+        <h1 class="font-serif text-5xl font-bold text-black sm:text-6xl">
+          Laboratorio IA
+        </h1>
+        <p class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-craft-muted">
+          Esta seccion documenta piezas, procesos y relatos artesanales creados
+          con apoyo de una herramienta generativa.
+        </p>
+      </section>
+
+      <!-- Imagen principal inspirada en el bloque visual de referencia -->
+      <section class="section-container">
+        <img
+          class="h-72 w-full rounded object-cover sm:h-[28rem]"
+          src="./assets/images/article-expo.jpg"
+          alt="Detalle de piezas artesanales expuestas en una muestra"
+          loading="lazy"
+        />
+      </section>
+
+      <section class="section-container py-14 sm:py-16">
+        <header class="mb-6">
+          <h2 class="font-serif text-3xl font-bold text-black">Las piezas</h2>
+          <p class="mt-2 text-craft-muted">
+            Tres resultados ficticios del laboratorio generativo.
+          </p>
+        </header>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="rounded bg-white p-6 shadow-lg shadow-black/10 ring-1 ring-black/5">
+            <h3 class="mb-8 text-base font-semibold text-black">
+              Cuaderno de barro
+            </h3>
+            <div class="flex items-center gap-3">
+              <img
+                class="h-10 w-10 rounded-full object-cover"
+                src="./assets/images/speaker-ana.jpg"
+                alt="Retrato de Ana Miro"
+                loading="lazy"
+              />
+              <div>
+                <p class="text-sm font-semibold text-black">Ana Miro</p>
+                <p class="text-sm leading-snug text-craft-muted">
+                  Ficha de proceso para una pieza ceramica de baja temperatura.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded bg-white p-6 shadow-lg shadow-black/10 ring-1 ring-black/5">
+            <h3 class="mb-8 text-base font-semibold text-black">
+              Trama vegetal
+            </h3>
+            <div class="flex items-center gap-3">
+              <img
+                class="h-10 w-10 rounded-full object-cover"
+                src="./assets/images/speaker-joel.jpg"
+                alt="Retrato de Joel Casas"
+                loading="lazy"
+              />
+              <div>
+                <p class="text-sm font-semibold text-black">Joel Casas</p>
+                <p class="text-sm leading-snug text-craft-muted">
+                  Relato ordenado de una cesta tejida con fibras de proximidad.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded bg-white p-6 shadow-lg shadow-black/10 ring-1 ring-black/5">
+            <h3 class="mb-8 text-base font-semibold text-black">
+              Archivo de color
+            </h3>
+            <div class="flex items-center gap-3">
+              <img
+                class="h-10 w-10 rounded-full object-cover"
+                src="./assets/images/speaker-nora.jpg"
+                alt="Retrato de Nora Vidal"
+                loading="lazy"
+              />
+              <div>
+                <p class="text-sm font-semibold text-black">Nora Vidal</p>
+                <p class="text-sm leading-snug text-craft-muted">
+                  Receta digital revisada para tintes naturales sobre tela.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-container border-t border-black/10 py-10">
+        <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+          <div>
+            <h2 class="text-xl font-semibold text-black">Raiz Artesana 2026 edition</h2>
+            <ul class="mt-10 flex gap-4 text-sm text-craft-muted" aria-label="Redes sociales ficticias">
+              <li><a class="hover:text-black" href="./index.html">Fb</a></li>
+              <li><a class="hover:text-black" href="./index.html">In</a></li>
+              <li><a class="hover:text-black" href="./index.html">Yt</a></li>
+              <li><a class="hover:text-black" href="./index.html">Ig</a></li>
+            </ul>
+          </div>
+
+          <nav aria-label="Piezas del laboratorio">
+            <h3 class="mb-5 text-sm font-semibold text-black">Piezas</h3>
+            <ul class="space-y-3 text-sm text-craft-muted">
+              <li>Cuaderno de barro</li>
+              <li>Trama vegetal</li>
+              <li>Archivo de color</li>
+            </ul>
+          </nav>
+
+          <nav aria-label="Participantes del laboratorio">
+            <h3 class="mb-5 text-sm font-semibold text-black">Participantes</h3>
+            <ul class="space-y-3 text-sm text-craft-muted">
+              <li>Ana Miro</li>
+              <li>Joel Casas</li>
+              <li>Nora Vidal</li>
+            </ul>
+          </nav>
+
+          <nav aria-label="Ediciones del laboratorio">
+            <h3 class="mb-5 text-sm font-semibold text-black">Ediciones</h3>
+            <ul class="space-y-3 text-sm text-craft-muted">
+              <li>2026</li>
+              <li>2025</li>
+              <li>2024</li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

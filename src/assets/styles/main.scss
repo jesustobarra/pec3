@@ -1,20 +1,61 @@
-/**
- * Use this file to import partials.
- * Do not include SCSS code in this file.
- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-/**
- * Import dependencies
- */
-@use "dependencies";
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-craft-primary px-5 py-3 font-semibold text-white no-underline transition-colors hover:bg-craft-text;
+  }
 
-/**
- * Import layouts
- * It's a best practice to use a different partial for each page
- */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-craft-primary px-5 py-3 text-sm font-semibold text-craft-primary no-underline transition-colors hover:bg-white/40;
+  }
 
-@use "layouts/home";
+  .section-container {
+    @apply mx-auto max-w-6xl px-4;
+  }
 
-/**
- * Do NOT include anything else in this file!
- */
+  .section-title {
+    @apply mb-6 font-serif text-3xl font-bold text-craft-text sm:text-4xl;
+  }
+
+  .header {
+    @apply border-b border-craft-primary/20 bg-craft-surface;
+  }
+
+  .header__container {
+    @apply mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .header__brand {
+    @apply text-xl font-bold text-craft-text no-underline;
+  }
+
+  .header__menu {
+    @apply flex flex-wrap gap-4 p-0 sm:gap-6;
+  }
+
+  .header__link {
+    @apply text-sm font-semibold text-craft-text no-underline transition-colors hover:text-craft-primary;
+  }
+
+  .footer {
+    @apply bg-craft-bg px-4 py-8 text-center text-craft-muted;
+  }
+
+  .footer__container {
+    @apply mx-auto max-w-6xl text-sm;
+  }
+
+  .footer__text {
+    @apply mx-auto max-w-none;
+  }
+
+  .card {
+    @apply overflow-hidden rounded-2xl border border-craft-text/10 bg-craft-surface shadow-xl shadow-craft-text/10;
+  }
+
+  .card__body {
+    @apply p-6;
+  }
+}
